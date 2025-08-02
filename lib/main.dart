@@ -1,19 +1,23 @@
 import 'package:flutter/material.dart';
-// main.dart
-import 'package:foam/Login_pages/user_login.dart'; // correct this path
+import 'package:provider/provider.dart';
+import 'models/cart_model.dart';
+import 'screens/login_screen.dart';
 
 void main() {
-  runApp(const MainApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: (_) => CartModel(),
+      child: MyApp(),
+    ),
+  );
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
-
+class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: LoginPage(), // match the class name!
+      home: LoginScreen(),
     );
   }
 }
