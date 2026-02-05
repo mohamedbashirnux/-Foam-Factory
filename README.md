@@ -1,16 +1,26 @@
-# foam
+# Foam Factory
 
-A new Flutter project.
+A Flutter mobile app for ordering foam products from the factory.
 
-## Getting Started
+## About
 
-This project is a starting point for a Flutter application.
+This is a foam factory ordering application where customers can create an account, browse available foam products, and place orders directly from their mobile device.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Create account and sign in
+- Browse all foam products
+- Click on items to view details
+- Place orders
+- View your order history
+- Manage your profile
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+- Flutter (Mobile App)
+- MySQL (Database)
+- Web API Backend
+
+## Note
+
+This project includes only the Flutter mobile application. The web version and MySQL database are separate components.
